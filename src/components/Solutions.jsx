@@ -101,6 +101,47 @@ const customApps = [
     ]
   },
   {
+    title: 'com.razeltech.webrtc — Unity WebRTC Networking',
+    reason: 'Why it was built: Real-time Unity 3D simulations and multiplayer applications need reliable peer-to-peer data and media transport without heavy third-party lock-in. Razel Tech built a dedicated Unity WebRTC package for low-latency networked simulation and multi-user sessions.',
+    icon: <Network size={24} className="text-cyber-blue" />,
+    links: [
+      { label: 'View GitHub Package', url: 'https://github.com/razeltech/com.razeltech.webrtc' }
+    ]
+  },
+  {
+    title: 'OpenCam — Wireless WebRTC Virtual Camera',
+    reason: 'Why it was built: Video teams and remote engineers often lack a dedicated webcam or want to use mobile optics without proprietary drivers or cloud relays. OpenCam turns Android, iPhone, and iPad browsers into a low-latency wireless WebRTC webcam and native Windows Virtual Camera over local Wi-Fi.',
+    icon: <Camera size={24} className="text-cyber-blue" />,
+    links: [
+      { label: 'View GitHub Repo', url: 'https://github.com/razeltech/opencam' }
+    ]
+  },
+  {
+    title: 'MyRemote — Consent-First Windows Remote Desktop',
+    reason: 'Why it was built: Remote support tools are often bloated, subscription-gated, or opaque about session access. Built with .NET 9 and WPF, MyRemote delivers fast, open-source, consent-first Windows-to-Windows remote desktop control.',
+    icon: <Terminal size={24} className="text-cyber-green" />,
+    links: [
+      { label: 'View GitHub Repo', url: 'https://github.com/razeltech/myremote' }
+    ]
+  },
+  {
+    title: 'CityBuilder 3D — Cooperative Multiplayer WebGL',
+    reason: 'Why it was built: Browser city builders are usually single-player or require centralized game servers. Razel Tech engineered a 1–4 player cooperative 3D city builder using Three.js WebGL and PeerJS WebRTC with street-level 1st/3rd person exploration.',
+    icon: <Box size={24} className="text-cyber-blue" />,
+    links: [
+      { label: 'Launch CityBuilder 3D', url: 'https://razeltech.github.io/citybuilder3d/' }
+    ]
+  },
+  {
+    title: 'EduRAG & athena-RAG — Retrieval-Augmented Generation',
+    reason: 'Why it was built: Educational and technical teams need grounded answers from their own documents rather than generic model guesses. Razel Tech built EduRAG and athena-RAG to deliver structured document retrieval and citation-backed knowledge workflows.',
+    icon: <Code2 size={24} className="text-cyber-green" />,
+    links: [
+      { label: 'EduRAG Repo', url: 'https://github.com/razeltech/EduRAG' },
+      { label: 'athena-RAG Repo', url: 'https://github.com/razeltech/athena-RAG' }
+    ]
+  },
+  {
     title: 'InvoiceVault GST Ledger Engine',
     reason: 'Why it was built: SMBs need reliable, air-gapped billing without recurring cloud fees. InvoiceVault acts as a private mini-ERP with direct GST ledgers (GSTR-1, 3B) and Excel exports straight from client-side storage.',
     icon: <Terminal size={24} className="text-white" />,

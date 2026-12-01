@@ -1,0 +1,50 @@
+# Razel Tech
+
+> Independent engineering and real-time simulation studio founded in September 2025 by Raja Vamsi Dhar Vallabhapurapu (Founder & CEO, 12+ years of Unity 3D experience since 2014). Based in Andhra Pradesh, India.
+
+## Leadership & Track Record
+- **Founder & CEO:** Raja Vamsi Dhar Vallabhapurapu — Lead Unity 3D Developer & Systems Architect (12+ years since 2014).
+- **Prior Defence Experience:** Principal developer and tech lead on 10+ defence training simulators and AR/VR projects for Indian Army training (Green Vision Solutions, 2014–2025).
+- **Website:** https://razeltech.github.io/
+- **GitHub:** https://github.com/razeltech
+- **LinkedIn (Company):** https://www.linkedin.com/company/razel-tech
+- **LinkedIn (Founder):** https://www.linkedin.com/in/raja-vamsi-dhar-vallabhapurapu-71b10475/
+- **Contact:** razeltech.in@gmail.com | rajavamsi009@gmail.com
+
+## Projects & Capabilities (By Domain)
+
+### 1. Defence & Tactical Simulators (Unity 3D, C#)
+- **T4S (Tank Troop Tactical Training Simulator):** Multi-user tactical trainer supporting 50+ concurrent trainees.
+- **MICLTTS:** BMP ICV crew training simulator (gunner, commander, leader).
+- **IGLA & VROP VR Simulators:** Immersive defence VR training systems (Unity, HTC Vive, VRVTK).
+- **3DOF & 6DOF Motion Simulators:** Hardware-integrated simulators over UDP, TCP, and serial protocols.
+- **Geographical Terrain War Planning Tool:** Terrain-based strategy simulation of Indian geography.
+
+### 2. Multiplayer, WebRTC & Real-Time Networking
+- **com.razeltech.webrtc:** Unity WebRTC networking package ([GitHub](https://github.com/razeltech/com.razeltech.webrtc)).
+- **OpenCam:** Low-latency wireless WebRTC webcam and native Windows Virtual Camera turning Android/iOS browsers into a Windows camera over local Wi-Fi ([GitHub](https://github.com/razeltech/opencam)).
+- **MyRemote:** Consent-first, open-source Windows-to-Windows remote desktop app built with .NET 9 and WPF ([GitHub](https://github.com/razeltech/myremote)).
+- **Chess Arena 3D:** Three.js WebGL chess with Web Worker AI and PeerJS WebRTC P2P multiplayer ([Live](https://razeltech.github.io/chessarena/) | [GitHub](https://github.com/razeltech/chessarena)).
+- **CityBuilder 3D:** Cooperative 1–4 player multiplayer WebGL city builder over PeerJS WebRTC ([Live](https://razeltech.github.io/citybuilder3d/) | [GitHub](https://github.com/razeltech/citybuilder3d)).
+
+### 3. VR, AR & Spatial Computing
+- **LOTOTO VR:** Meta Quest 3 & OpenXR electrical safety lock-out/tag-out training application.
+- **Razel Studio XR:** Unity interactive interior configurator with live material switching.
+- **Divya Drusti:** Real-time on-device AR spatial vision studio using WebGL2 shaders and MediaPipe AI ([Live](https://razeltech.github.io/divya-drusti/) | [GitHub](https://github.com/razeltech/divya-drusti)).
+- **Anatomy 3D & AR Education Apps:** Interactive Three.js/WebXR anatomy learning and Unity AR Foundation mobile apps for Android/iOS.
+
+### 4. BIM / IFC & Digital Twins
+- **Industrial BIM Core:** Real-time Unity WebGL visualization of 1GB+ industrial IFC models with persistent GlobalIds and architectural hierarchies.
+
+### 5. Enterprise SaaS, Offline-First PWAs, AI & Utilities
+- **InvoiceVault:** Offline-first Indian GST billing and ledger engine ([Live](https://razeltech.github.io/InvoiceVaultDemo/) | [GitHub](https://github.com/razeltech/InvoiceVaultDemo)).
+- **MEDIC:** Air-gapped offline family medicine routine & inventory PWA with 145+ PMBJP Jan Aushadhi formulations ([Live](https://razeltech.github.io/medic/) | [GitHub](https://github.com/razeltech/medic)).
+- **MediCore Pro:** Outpatient clinical management SaaS ([Live](https://medi-core-pro.vercel.app/)).
+- **TeamFlow OS:** Agile project management SaaS for SMEs ([Live](https://teamflow-rt.vercel.app/)).
+- **Showroom OS:** Automotive dealership CRM ([Live](https://showroomos.vercel.app/)).
+- **Content Hub:** Multi-tenant media scheduling OS ([Live](https://contenthub-dashboarddemo.vercel.app/)).
+- **MotoLog:** Vehicle maintenance and fuel telemetry PWA ([Live](https://motologger.vercel.app/)).
+- **EduRAG & athena-RAG:** Retrieval-Augmented Generation systems ([EduRAG](https://github.com/razeltech/EduRAG) | [athena-RAG](https://github.com/razeltech/athena-RAG)).
+- **PURGE:** Zero-cloud client-side C2PA, AI tag, and EXIF metadata sanitizer ([Live](https://razeltech.github.io/purge/) | [GitHub](https://github.com/razeltech/purge)).
+- **MAHATI:** Procedural Web Audio synthesizer and multi-track studio ([Live](https://razeltech.github.io/virtual-music-studio/) | [GitHub](https://github.com/razeltech/virtual-music-studio)).
+- **FastCopy, MoodStreak & Jwala:** Utility, mindfulness ([MoodStreak](https://moodstreak.vercel.app/)), and interactive 3D Diwali courtyard ([Jwala](https://razeltech.github.io/diwali/)).
