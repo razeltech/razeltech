@@ -148,6 +148,14 @@ const customApps = [
     links: [
       { label: 'Launch Billing Engine', url: 'https://razeltech.github.io/InvoiceVaultDemo/' }
     ]
+  },
+  {
+    title: 'Practice Hub — CA & Tax Consultant Practice Management',
+    reason: 'Why it was built: Small CA practices chase documents, fees and deadlines from memory, WhatsApp and Excel. Practice Hub turns the client list into a daily to-do list with WhatsApp reminders already written in English, Hindi or Telugu, a filing tracker, and GST invoices with UPI QR, all offline with data kept on the device.',
+    icon: <Terminal size={24} className="text-cyber-green" />,
+    links: [
+      { label: 'Open Practice Hub', url: 'https://razeltech.github.io/ca-erp/' }
+    ]
   }
 ];
 

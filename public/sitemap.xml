@@ -41,6 +41,25 @@
     </image:image>
   </url>
 
+  <!-- Practice Hub — Practice Management for CAs & Tax Consultants -->
+  <url>
+    <loc>https://razeltech.github.io/ca-erp/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://razeltech.github.io/ca-erp/og-image.jpg</image:loc>
+      <image:title>Practice Hub by Razel Tech — Practice Management for CAs &amp; Tax Consultants</image:title>
+      <image:caption>Daily briefing, WhatsApp reminders in English, Hindi and Telugu, filing tracker and GST invoices with UPI QR</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://razeltech.github.io/ca-erp/app.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- MEDIC — Offline-First Family Medicine Routine & Inventory Guardian -->
   <url>
     <loc>https://razeltech.github.io/medic/</loc>

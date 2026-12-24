@@ -38,6 +38,7 @@
 
 ### 5. Enterprise SaaS, Offline-First PWAs, AI & Utilities
 - **InvoiceVault:** Offline-first Indian GST billing and ledger engine ([Live](https://razeltech.github.io/InvoiceVaultDemo/) | [GitHub](https://github.com/razeltech/InvoiceVaultDemo)).
+- **Practice Hub:** Practice management for CAs and tax consultants: daily briefing of overdue fees, missing documents and GST/ITR/TDS/ROC deadlines, WhatsApp reminders in English, Hindi and Telugu, filing tracker, GST invoices with UPI QR; offline, data stays on the device ([Live](https://razeltech.github.io/ca-erp/) | [Details](https://razeltech.github.io/ca-erp/llms.txt)).
 - **MEDIC:** Air-gapped offline family medicine routine & inventory PWA with 145+ PMBJP Jan Aushadhi formulations ([Live](https://razeltech.github.io/medic/) | [GitHub](https://github.com/razeltech/medic)).
 - **MediCore Pro:** Outpatient clinical management SaaS ([Live](https://medi-core-pro.vercel.app/)).
 - **TeamFlow OS:** Agile project management SaaS for SMEs ([Live](https://teamflow-rt.vercel.app/)).

@@ -161,6 +161,16 @@ const PROJECTS = [
     images: ['projects/invoicevault/dashboard.png', 'projects/invoicevault/login.png']
   },
   {
+    id: 'practicehub',
+    title: 'PRACTICE_HUB_CA',
+    type: 'LABS',
+    tags: ['Vanilla JS', 'PWA', 'Offline', 'GST'],
+    description: 'Practice management for CAs and tax consultants. Daily briefing of overdue fees, missing documents and GST/ITR/TDS/ROC deadlines, WhatsApp reminders in English, Hindi and Telugu, work tracker, GST invoices with UPI QR. Free and fully offline.',
+    link: 'https://razeltech.github.io/ca-erp/',
+    status: 'OPERATIONAL',
+    images: ['projects/practicehub/dashboard.webp', 'projects/practicehub/outbox.webp']
+  },
+  {
     id: 'contenthub',
     title: 'CONTENT_HUB_OS',
     type: 'LABS',
